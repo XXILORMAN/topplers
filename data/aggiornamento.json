@@ -1,4 +1,4 @@
 {
-  "minima": 20,
+  "minima": 23,
   "nota": "Versione minima di Topplers sul telefono (codice di versione di Google Play). Se il gioco installato e piu vecchio, all avvio parte l aggiornamento di Google Play. ADR-193."
 }
